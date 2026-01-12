@@ -6,6 +6,7 @@ import { LoginPage } from "@/pages/LoginPage";
 import { NotFoundPage } from "@/pages/NotFoundPage";
 import { PlaceholderPage } from "@/pages/PlaceholderPage";
 import { HomePage } from "@/pages/HomePage";
+import { AdminCreateUserPage } from "@/pages/AdminCreateUserPage";
 import { useMenuStore } from "@/store/menu.store";
 import { flattenMenu } from "@/utils/tree";
 
@@ -21,6 +22,7 @@ export function App() {
         <Route element={<ProtectedRoute />}>
           <Route path="/app" element={<ProtectedLayout />}>
             <Route index element={<HomePage />} />
+            <Route path="admin/users" element={<AdminCreateUserPage />} />
             {dynamicRoutes.map((route) => (
               <Route
                 key={route.code}
