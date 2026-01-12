@@ -34,4 +34,12 @@ npm run dev
 - Auth: HTTP Basic para endpoints protegidos.
 - Menu: `GET /api/menu`
 
+### Endpoints administrativos (ROLE_ADMIN)
+
+- `POST /api/admin/permissions`
+- `POST /api/admin/users`
+- `POST /api/admin/menu-items`
+- `POST /api/admin/users/{userId}/permissions/{permissionId}`
+- `POST /api/admin/menu-items/{menuId}/permissions/{permissionId}`
+
 > **Nota de segurança**: este projeto mantém o token Basic em memória e em `sessionStorage` apenas para fins de demo local. Em produção, use JWT/refresh tokens com armazenamento seguro.
